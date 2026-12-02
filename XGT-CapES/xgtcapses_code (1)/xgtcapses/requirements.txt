@@ -1,0 +1,9 @@
+# Pre-installed on Kaggle GPU notebooks. Tested API levels:
+torch>=2.1
+numpy>=1.24
+scipy>=1.10        # scipy.stats.studentized_range, binomtest
+pandas>=2.0
+scikit-learn>=1.2
+matplotlib>=3.7
+mne>=1.4           # EDF reading
+tabulate           # optional: markdown tables in RESULTS.md
